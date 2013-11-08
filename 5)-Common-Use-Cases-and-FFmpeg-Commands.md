@@ -2,7 +2,8 @@
 
 _I’m an archivist who wants to put some video on the web._
 I should first figure out what my requirements are: 
-- Desired format/wrapper, desired video codec, desired audio codec, desired bitrate (under 1mbit), multipass option enabled, progressive, pixel format (incorporates color space, chroma subsampling, endianness, channel order (packed or palleted - rgb, ggg, bbb), bit depth - only 8 bit depth should be used for web video). Must correspond to target format - 4:2:0 that works with the color space in the original and the derivative.
+Desired format/wrapper, desired video codec, desired audio codec, desired bitrate (under 1mbit), multipass option enabled, progressive, pixel format (incorporates color space, chroma subsampling, endianness, channel order (packed or palleted - rgb, ggg, bbb), bit depth - only 8 bit depth should be used for web video). Must correspond to target format - 4:2:0 that works with the color space in the original and the derivative.
+[Needs more info...]
 
 Or, ask your web developer to contribute specifications for the desired file format and evaluate results on sample files.
 
