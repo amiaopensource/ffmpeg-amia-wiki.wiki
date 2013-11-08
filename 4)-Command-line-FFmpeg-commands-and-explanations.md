@@ -1,4 +1,3 @@
-
 **FFmpeg Commands**
 
 **Baseline syntax of an FFmpeg command...**
