@@ -12,7 +12,7 @@ In this case, we're using 'prores' to specify the prores codec, 'pcms16le' to si
 
 (To find out how ffmpeg refers to your desired codec in the libavcodec library, check the [codecs library page](https://github.com/amiaopensource/ffmpeg/wiki/FFmpeg-Codec-Commands).)
 
-However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  You can get more control over your output by specifying factors such as bit rate, profile, and pixel format.  Typing ffmpeg -h encoder=[codec] will give you a list of different options that you can use with each codec.  
+However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  By default, ffmpeg also only transcodes one video stream and one audio stream for each file; if there are multiple streams, they will not be included in the final output.  You can get more control over your output by specifying factors such as bit rate, profile, pixel format, and number of streams transcoded.  Typing ffmpeg -h encoder=[codec] will give you a list of codec-specific options that you can use to customize the different codecs.  
 
 Below are some common use cases for creating those specifications.
 
@@ -21,9 +21,8 @@ Below are some common use cases for creating those specifications.
 
  
 
-**Use case:** Need to import file into Final Cut Pro that FCP will not support.  
-**Example:** FCP will not support the ffv1 codec or mkv container.  
-**Solution:** Transcode ffv1 in mkv to uncompressed 4:2:2 video with a Quicktime wrapper, tagged as 2vuy.
+**Use case:** Need to import ffv1 file into Final Cut Pro, but FCP will not support the ffv1 or mkv container.  
+**Example:** Transcode ffv1 in mkv to uncompressed 4:2:2 video with a Quicktime wrapper, tagged as 2vuy.
 
 **Command:**
  
@@ -44,6 +43,28 @@ ffmpeg: calls the program
 
 ***
 
+**Use case:** I need to put my file in a different codec, but I don't want to change anything about the actual video or audio content.  
+**Example:** Copy the audio and video streams, but change the codec in the output file.
+
+**Command:**
+
+FFmpeg -i {inputfile.avi} -vcodec copy -map 0:a -map 0:v -acodec copy {outputfile.mov}
+
+**Breakdown:**
+
+ffmpeg: calls the program  
+-i: tells ffmpeg that we want to process an input file  
+{filepath/inputfile.avi}: tells ffmpeg that we want to process an avi file
+-vcodec copy: tells ffmpeg that we don't want to change the video codec and can copy what's already in the file
+-map 0:a: tells ffmpeg that we want to include all audio streams  
+-map 0:a: tells ffmpeg that we want to include all video streams  
+-acodec copy: tells ffmpeg that we don't want to change the audio codec and can copy what's already in the file  
+{filepath/outputfile.mov}: renames the file, including the desired codec extension  
+
+
+
+***
+
 
 **Use case:** Create full-resolution access file that is compatible with multiple operating systems.  
 **Example:** Transcode your master/preservation file into H.264 video codec in an MP4 container 
@@ -55,6 +76,7 @@ ffmpeg: calls the program
 Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy {filepath/outputfile.mp4}
 
 **Breakdown:**
+
 ffmpeg: calls the program  
 -i: tells ffmpeg that we want to process an input file  
 {filepath/inputfile.extension}: tells ffmpeg what file we want to process  
@@ -70,10 +92,11 @@ ffmpeg: calls the program
 Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy -preset veryslow -crf 18 {filepath/outputfile.mp4}
 
 **Breakdown:**  
+
 -preset veryslow: indicates that you're willing to wait longer for the highest quality file
 -crf 18: specifies a lower Constant Rate Factor for less compression 
 
-**Modification:** libx264 also defaults to a 4:2:2 pixel format.  Some versions of Quicktime can't read x264 files in 4:2:2.  In order to allow the video to play in a standard Quicktime player, it is necessary to specify a pixel format of 4:2:0.  
+**Modification:** libx264 also defaults to a 4:2:2 pixel format.  Some versions of Quicktime can't read x264 files in 4:2:2.  In order to allow the video to play in all Quicktime players, it is necessary to specify a pixel format of 4:2:0.  
 
 **Command:**
 
@@ -82,3 +105,7 @@ Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -pix_fmt yuv420p -acode
 **Breakdown:**
 
 -pix_fmt yuv420p: specifies a pixel format of YUV 4:2:0 to allow the file to play in a standard Quicktime player
+
+
+***
+
