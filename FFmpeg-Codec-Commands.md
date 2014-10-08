@@ -1,8 +1,8 @@
 **Commonly-used audio and video encoders**
 
-**Video:**
+**Video:**  
 DV: dvvideo  
-MPEG-2: mpeg2video, mpegvideo
+MPEG-2: mpeg2video, mpegvideo  
 h264: libx264  
 Uncompressed 4:2:2 10-bit: v210  
 Apple Prores: prores 
@@ -12,7 +12,7 @@ JPEG 2000: jpeg2000, libopenjpeg
 24-bit PCM:  pcm_s24be, pcm_s24le  
 AAC: AAC  
 
-In order to find the default profile of your selected codec, type: ffmpeg -h encoder=[encoder] and ffmpeg will tell you what the defaults are and what the options are for changing them.  
+
 
 **See below for the full codec list. **
 
