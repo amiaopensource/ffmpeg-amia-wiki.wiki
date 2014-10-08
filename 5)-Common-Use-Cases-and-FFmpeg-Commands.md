@@ -6,7 +6,7 @@ _I’m an archivist who wants to figure out the properties of an existing AV fil
 **Solution:**
 Using ffprobe, a tool which is part of FFmpeg, you can reveal a number of relevant specifications pertaining to the file.
 
-**Command**
+**Command:**_
 ffprobe -i {path/inputfile.extension} -show_format -show_streams -show_data -show_versions  
 
 **Result**
