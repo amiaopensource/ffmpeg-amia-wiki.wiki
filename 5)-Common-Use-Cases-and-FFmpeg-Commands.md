@@ -54,6 +54,6 @@ A report detailing information related to the file format and streams in xml.
 
 _I’m an archivist who wants to create a clip from an existing video file without changing any characteristics of the file other than duration..._
 
-**Code:** 
+**Command:** 
 FFmpeg -i {inputfile.extension} -ss 00:00:00.00 -t ## -vcodec copy -acodec copy {outputfile.extension}
 
