@@ -10,7 +10,13 @@ ffmpeg -i file.avi -vcodec prores -acodec aac file.mov
 
 (To find out how ffmpeg refers to your desired codec in the ffmpeg library, check the [codecs terminology page.](https://github.com/amiaopensource/ffmpeg/wiki/FFmpeg-Codec-Commands)  
 
-However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  And if you don't tell it to map all streams, it will only 
+However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  You can get more control over your output by specifying factors such as bit rate, profile, and pixel format.
+
+Below are some common use cases for creating those specifications.
+
+
+***
+
  
 
 **Use case:** Need to import file into Final Cut Pro that FCP will not support.  
