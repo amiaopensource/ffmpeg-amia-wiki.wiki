@@ -4,12 +4,13 @@ Transcoding in ffmpeg allows for a lot of flexibility.  At the most basic level,
 
 ffmpeg -i {filepath/inputfile}.{inputwrapper} -vcodec {desired video codec} -acodec {desired audio codec} {outputfile}.{outputwrapper}
 
-So in a real example, that might look like:  
+So in a real example, transcoding from a 10-bit uncompressed AVI file to a Quicktime Apple Prores file with AAC audio might look like:  
 
 ffmpeg -i file.avi -vcodec prores -acodec aac file.mov
 
-(To find out how ffmpeg refers to your desired codec in the ffmpeg library, check the codecs terminology page.)  
+(To find out how ffmpeg refers to your desired codec in the ffmpeg library, check the [codecs terminology page.](https://github.com/amiaopensource/ffmpeg/wiki/FFmpeg-Codec-Commands)  
 
+However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  And if you don't tell it to map all streams, it will only 
  
 
 **Use case:** Need to import file into Final Cut Pro that FCP will not support.  
