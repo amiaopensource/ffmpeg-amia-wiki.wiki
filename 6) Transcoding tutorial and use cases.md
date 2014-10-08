@@ -81,7 +81,7 @@ ffmpeg: calls the program
 -i: tells ffmpeg that we want to process an input file  
 {filepath/inputfile.extension}: tells ffmpeg what file we want to process  
 -vcodec libx264: tells ffmpeg that we want to change the video codec of the file to h264
--acodec copy: tells ffmpeg not to change the audio codec
+-acodec copy: tells ffmpeg not to change the audio codec  
 {filepath/outputfile.mp4}: renames the file, including the desired codec extension  
 
 
