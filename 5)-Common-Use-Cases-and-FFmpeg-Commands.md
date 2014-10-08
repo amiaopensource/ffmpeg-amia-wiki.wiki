@@ -66,3 +66,4 @@ _I'm an archivist who wants to play a video_
 Use ffplay, an ffmpeg tool, to play your video  
 
 **Command:**  
+ffplay {file input name/.extension}  
