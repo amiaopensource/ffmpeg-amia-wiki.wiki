@@ -57,3 +57,12 @@ _I’m an archivist who wants to create a clip from an existing video file witho
 **Command:** 
 FFmpeg -i {inputfile.extension} -ss 00:00:00.00 -t ## -vcodec copy -acodec copy {outputfile.extension}
 
+***
+
+**Case:**  
+_I'm an archivist who wants to play a video_  
+
+**Solution:**
+Use ffplay, an ffmpeg tool, to play your video  
+
+**Command:**  
