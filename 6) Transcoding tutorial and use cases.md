@@ -6,7 +6,7 @@ Transcoding in ffmpeg allows for a lot of flexibility.  At the most basic level,
 
 So in a real example, transcoding from a 10-bit uncompressed AVI file to a Quicktime Apple Prores file with AAC audio might look like:  
 
-**ffmpeg -i file.avi -vcodec prores -acodec pcms16le file.mov  **
+**ffmpeg -i file.avi -vcodec prores -acodec pcms16le file.mov**
 
 In this case, we're using 'prores' to specify the prores codec, 'pcms16le' to signify 16-bit PCM audio, and the suffix '.mov' to wrap the video as a Quicktime file.  
 
