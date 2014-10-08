@@ -12,7 +12,7 @@ In this case, we're using 'prores' to specify the prores codec, 'pcms16le' to si
 
 (To find out how ffmpeg refers to your desired codec in the libavcodec library, check the [codecs library page](https://github.com/amiaopensource/ffmpeg/wiki/FFmpeg-Codec-Commands).)
 
-However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  You can get more control over your output by specifying factors such as bit rate, profile, and pixel format.  Typing ffmpeg -h encoder=[codec] will giev you a list of different format-specific options.  
+However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  You can get more control over your output by specifying factors such as bit rate, profile, and pixel format.  Typing ffmpeg -h encoder=[codec] will give you a list of different options that you can use with each codec.  
 
 Below are some common use cases for creating those specifications.
 
@@ -41,9 +41,44 @@ ffmpeg: calls the program
 {filepath/outputfile.mov}: renames the file, including the desired codec extension  
 (NOTE: Make sure to change the name of the file when transcoding -- otherwise you will accidentally overwrite your file before the transcode is finished.  FFmpeg will warn you about this if it looks like you're going to overwrite an existing file, but it's something to be aware of.)
 
- 
 
-**Use case:** Create full-resolution access file that is compatible with multiple operating systems.
-**Example:** Transcode your master/preservation file into H.264 video codec in an MP4 container with 4:2:0 chroma subsampling. Note that this includes the current default preset (medium) for x264 compression quality. For better quality (with slower transcoding), you can substitute one of the following: slow, slower, veryslow. Make sure you have the x264 library installed. Instructions are here: http://www.FFmpeg.org/general.html#x264 Also note that you have to include the pixel format command -pix_fmt yuv420p so that the video can be played in Quicktime.
+***
 
-FFmpeg -i {filepath/inputfile.extension} -vcodec libx264 -pix_fmt yuv420p -preset medium -crf 18 {filepath/outputfile.extension}
+
+**Use case:** Create full-resolution access file that is compatible with multiple operating systems.  
+**Example:** Transcode your master/preservation file into H.264 video codec in an MP4 container 
+
+(NOTE: In order to transcode to x64 video, you will need to make sure you have the x264 library installed. Instructions are here: http://www.FFmpeg.org/general.html#x264.)
+
+**Command:**
+
+Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy {filepath/outputfile.mp4}
+
+**Breakdown:**
+ffmpeg: calls the program  
+-i: tells ffmpeg that we want to process an input file  
+{filepath/inputfile.extension}: tells ffmpeg what file we want to process  
+-vcodec libx264: tells ffmpeg that we want to change the video codec of the file to h264
+-acodec copy: tells ffmpeg not to change the audio codec
+{filepath/outputfile.mp4}: renames the file, including the desired codec extension  
+
+
+**Modification:** libx264 defaults to a 'medium' preset for compression quality and a crf of 23.  For better quality with slower transcoding, the following can be substituted: slow, slower, veryslow; the CRF (constant rate factor, the default quality settings for x264 compression) can also be altered to indicate less compression. 
+
+**Command:**
+
+Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy -preset veryslow -crf 18 {filepath/outputfile.mp4}
+
+**Breakdown:**  
+-preset veryslow: indicates that you're willing to wait longer for the highest quality file
+-crf 18: specifies a lower Constant Rate Factor for less compression 
+
+**Modification:** libx264 also defaults to a 4:2:2 pixel format.  Some versions of Quicktime can't read x264 files in 4:2:2.  In order to allow the video to play in a standard Quicktime player, it is necessary to specify a pixel format of 4:2:0.  
+
+**Command:**
+
+Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -pix_fmt yuv420p -acodec copy -preset medium -crf 18 {filepath/outputfile.mp4}
+
+**Breakdown:**
+
+-pix_fmt yuv420p: specifies a pixel format of YUV 4:2:0 to allow the file to play in a standard Quicktime player
