@@ -12,13 +12,21 @@ FFmpeg -i {filepath/inputfile.mkv} -vcodec rawvideo -pix_fmt uyvy422 -vtag 2vuy 
 **Breakdown:**
 
 ffmpeg: calls the program
+
 -i: tells ffmpeg that we want to process an input file
+
 {filepath/inputfile.mkv}: tells ffmpeg what file we want to process
+
 -vcodec rawvideo: tells ffmpeg that we want to change the video codec of the file
+
 -pix_fmt uyvy422: specifies that we want to format the pixel as [YUV 4:2:2](http://en.wikipedia.org/wiki/YUV)
+
 -vtag 2vuy: makes sure that your video will be tagged with the [2vuy codec](http://www.digitalpreservation.gov/formats/fdd/fdd000370.shtml) when programs attempt to extract metadata 
+
 -acodec copy: tells ffmpeg that we don't want to change the audio codec and can copy what's already in the file
+
 {filepath/outputfile.mov}: renames the file, including the desired codec extension
+
 NOTE: Make sure to change the name of the file when transcoding -- otherwise you will accidentally overwrite your file before the transcode is finished.  FFmpeg will warn you about this if it looks like you're going to overwrite an existing file, but it's something to be aware of.  
 
 Use case: Create full-resolution access file that is compatible with multiple operating systems.
