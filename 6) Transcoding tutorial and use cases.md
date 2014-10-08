@@ -6,11 +6,13 @@ ffmpeg -i {filepath/inputfile}.{inputwrapper} -vcodec {desired video codec} -aco
 
 So in a real example, transcoding from a 10-bit uncompressed AVI file to a Quicktime Apple Prores file with AAC audio might look like:  
 
-ffmpeg -i file.avi -vcodec prores -acodec aac file.mov
+ffmpeg -i file.avi -vcodec prores -acodec pcms16le file.mov  
 
-(To find out how ffmpeg refers to your desired codec in the ffmpeg library, check the [codecs terminology page.](https://github.com/amiaopensource/ffmpeg/wiki/FFmpeg-Codec-Commands)  
+In this case, we're using 'prores' to specify the prores codec, 'pcms16le' to signify 16-bit PCM audio, and the suffix '.mov' to wrap the video as a Quicktime file.  
 
-However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  You can get more control over your output by specifying factors such as bit rate, profile, and pixel format.
+(To find out how ffmpeg refers to your desired codec in the libavcodec library, check the [codecs library page](https://github.com/amiaopensource/ffmpeg/wiki/FFmpeg-Codec-Commands).)
+
+However, when all you do is specify a codec, ffmpeg will apply certain defaults based on what it assumes about that codec and what you want in a file.  For example, when h264 is selected, it defaults to a medium profile, and you may want a higher quality video file.  You can get more control over your output by specifying factors such as bit rate, profile, and pixel format.  Typing ffmpeg -h encoder=[codec] will giev you a list of different format-specific options.  
 
 Below are some common use cases for creating those specifications.
 
@@ -21,7 +23,7 @@ Below are some common use cases for creating those specifications.
 
 **Use case:** Need to import file into Final Cut Pro that FCP will not support.  
 **Example:** FCP will not support the ffv1 codec or mkv container.  
-**Solution:** Transcode ffv1 in mkv to uncompressed in mov.
+**Solution:** Transcode ffv1 in mkv to uncompressed 4:2:2 video with a Quicktime wrapper, tagged as 2vuy.
 
 **Command:**
  
