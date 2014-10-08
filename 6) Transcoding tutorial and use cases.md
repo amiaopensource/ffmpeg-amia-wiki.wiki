@@ -55,9 +55,9 @@ FFmpeg -i {inputfile.avi} -vcodec copy -map 0:a -map 0:v -acodec copy {outputfil
 ffmpeg: calls the program  
 -i: tells ffmpeg that we want to process an input file  
 {filepath/inputfile.avi}: tells ffmpeg that we want to process an avi file
--vcodec copy: tells ffmpeg that we don't want to change the video codec and can copy what's already in the file
--map 0:a: tells ffmpeg that we want to include all audio streams  
--map 0:a: tells ffmpeg that we want to include all video streams  
+-vcodec copy: tells ffmpeg that we don't want to change the video codec and can copy what's already in the file  
+-map 0:a : tells ffmpeg that we want to include all audio streams  
+-map 0:a : tells ffmpeg that we want to include all video streams  
 -acodec copy: tells ffmpeg that we don't want to change the audio codec and can copy what's already in the file  
 {filepath/outputfile.mov}: renames the file, including the desired codec extension  
 
