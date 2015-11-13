@@ -47,9 +47,9 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/linuxbrew/go/in
 
 Then add to your .bashrc or .zshrc the following lines:
 
-export PATH="$HOME/.linuxbrew/bin:$PATH"
-export MANPATH="$HOME/.linuxbrew/share/man:$MANPATH"
-export INFOPATH="$HOME/.linuxbrew/share/info:$INFOPATH"
+export PATH="$HOME/.linuxbrew/bin:$PATH"  
+export MANPATH="$HOME/.linuxbrew/share/man:$MANPATH"  
+export INFOPATH="$HOME/.linuxbrew/share/info:$INFOPATH"  
 
 After successful installation you should execute:
 
