@@ -40,6 +40,7 @@ Finally, tell Windows where to find those files.  Right click on My Computer and
 FFmpeg is a command-line program.  To use FFmpeg you must open a Command Prompt window found in the Start Menu or by using Windows Help.  To test your installation of FFmpeg, enter the following command into the Command Prompt window: “FFmpeg –version” and press Enter (don’t type the quotes).  You should get a response that will list the FFmpeg version followed by a bunch of information.  If you typed the command correctly, yet did not get a response, double check your entry for the Path value by typing “path” <Enter> into the command prompt window and confirm that the path to your FFMPEG folder appears correctly.  If not, repeat the steps to edit the path and enter it correctly.
 
 **Linux installation using linuxbrew**
+
 First install linuxbrew, a package manger originally designed for OS X, which has been ported to Linux. You can install linuxbrew by pasting the following command at a Terminal prompt:
 
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/linuxbrew/go/install)"
