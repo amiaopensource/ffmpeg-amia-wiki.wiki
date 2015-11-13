@@ -3,7 +3,7 @@ You might need help installing and configuring depending on your specific contex
 
 **Mac installation:**
 http://FFmpeg.org/trac/FFmpeg/wiki/MacOSXCompilationGuide  
-Make sure XCode is installed on your computer. Versions of this vary depending on your operating system version. See App Store for most recent version, and https://developer.apple.com/ for previous versions. 
+Make sure Xcode is installed on your computer. Versions of this vary depending on your operating system version. See App Store for most recent version, and https://developer.apple.com/ for previous versions. 
 Choose a package manager. Our example here will use Homebrew.  
 Install Homebrew (see http://brew.sh/ for most updated information and installation instructions). Advantages to using a package manager like this to install include easily installed updates - just type brew update FFmpeg
 Open terminal and copy/paste, then press enter:   
@@ -38,4 +38,18 @@ FFmpeg does not install itself as a regular windows program since it is not used
 Finally, tell Windows where to find those files.  Right click on My Computer and select “Properties”.  Click on the “Advanced” tab then click the “Environment Variables” button.  Scroll through the “System Variables” and select “Path”.  Click the edit button, then move the cursor to the end of the “Variable Value” box.  Type a semicolon then type or paste the full path of the FFMPEG folder.  This will look something like “C:\Program Files\FFMPEG\” (or “C:\Program Files (x86)\FFMPEG\” on a 64 bit system).  Click OK several times to close all of the System Properties windows.  You can also close all of the folder windows.  
  
 FFmpeg is a command-line program.  To use FFmpeg you must open a Command Prompt window found in the Start Menu or by using Windows Help.  To test your installation of FFmpeg, enter the following command into the Command Prompt window: “FFmpeg –version” and press Enter (don’t type the quotes).  You should get a response that will list the FFmpeg version followed by a bunch of information.  If you typed the command correctly, yet did not get a response, double check your entry for the Path value by typing “path” <Enter> into the command prompt window and confirm that the path to your FFMPEG folder appears correctly.  If not, repeat the steps to edit the path and enter it correctly.
- 
+
+**Linux installation using linuxbrew**
+First install linuxbrew, a package manger originally designed for OS X, which has been ported to Linux. You can install linuxbrew by pasting the following command at a Terminal prompt:
+
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/linuxbrew/go/install)"
+
+Then add to your .bashrc or .zshrc the following lines:
+
+export PATH="$HOME/.linuxbrew/bin:$PATH"
+export MANPATH="$HOME/.linuxbrew/share/man:$MANPATH"
+export INFOPATH="$HOME/.linuxbrew/share/info:$INFOPATH"
+
+After successful installation you should execute:
+
+brew doctor
