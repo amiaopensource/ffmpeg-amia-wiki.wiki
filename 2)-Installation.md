@@ -54,3 +54,7 @@ export INFOPATH="$HOME/.linuxbrew/share/info:$INFOPATH"
 After successful installation you should execute:
 
 brew doctor
+
+Once linuxbrew is installed, you can build FFmpeg e.g. with the command:
+
+brew install ffmpeg --with-freetype --with-openjpeg --with-x265
