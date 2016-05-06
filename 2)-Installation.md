@@ -1,3 +1,5 @@
+**CAVEAT many links on this page are broken (2016-05-06).**
+
 **Installation**
 You might need help installing and configuring depending on your specific context and applications. We are including here general instructions followed by use cases for specific applications specific to archivist’s applications, sampled from our group.
 
