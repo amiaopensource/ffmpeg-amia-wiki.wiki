@@ -16,6 +16,17 @@ AAC: AAC
 
 **See below for the full codec list. **
 
+**CAVEAT BEGIN**
+
+**This list is outdated (2016-05-08)**
+
+You can generate an updated list, corresponding to the actual installed version of FFmpeg, with the command:
+
+`ffmpeg -codecs -loglevel quiet`
+
+**END CAVEAT**
+
+
 Codecs:	
  D..... = Decoding supported	
  .E.... = Encoding supported	
