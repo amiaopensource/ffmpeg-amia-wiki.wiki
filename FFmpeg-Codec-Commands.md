@@ -14,7 +14,7 @@ AAC: AAC
 
 
 
-**See below for the full codec list. **
+**See below for the full codec list.**
 
 **CAVEAT BEGIN**
 
