@@ -10,7 +10,7 @@ Here is an example of a command (used below) that transcodes ffv1 in mkv to an u
 ffmpeg -i {filepath/inputfile.mkv} -vcodec rawvideo -pix_fmt uyvy422 -vtag 2vuy -acodec copy {filepath/outputfile.mov}
 
 `ffmpeg`  
-* \A command must always start with ffmpeg because we are calling the program.
+* A command must always start with ffmpeg because we are calling the program.
 
 `-i {filepath/inputfile.mkv} ` 
 * `-i` is the command for input. Type `-i` and follow it with the file you want to work with (without the curly brackets).
