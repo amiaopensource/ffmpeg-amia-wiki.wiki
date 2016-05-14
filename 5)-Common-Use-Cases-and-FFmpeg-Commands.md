@@ -10,7 +10,7 @@ Using ffprobe, a tool which is part of FFmpeg, you can reveal a number of releva
 
 **Command:**  
 
-ffprobe -i {path/inputfile.extension} -show_format -show_streams -show_data -show_versions
+`ffprobe -i {path/inputfile.extension} -show_format -show_streams -show_data -show_versions`
 
 **Result:**
 Properties (including format, codecs, duration, size, and bitrate) will be listed in the Terminal window.
@@ -24,12 +24,12 @@ _I’m an archivist who wants to generate thumbnails for videos in a collection�
 You have multiple options for grabbing thumbnails. One way is to create a command to grab a thumbnail from a stated point in the video. You can also have thumbnails created periodically based off of a rate specified in the command.  
 
 **Command:**  
-ffmpeg -i {path/inputfile.extension} -ss 00:00:20 -f image2 -vframes 1 thumb.png  
+`ffmpeg -i {path/inputfile.extension} -ss 00:00:20 -f image2 -vframes 1 thumb.png ` 
 
 
 OR
 
-ffmpeg -i {path/inputfile.extension} -f image2 -vf fps=fps=1 out%d.png  
+`ffmpeg -i {path/inputfile.extension} -f image2 -vf fps=fps=1 out%d.png`  
 
 **Result:**
 The first command will grab a thumbnail 20 seconds into the video  
@@ -44,7 +44,7 @@ Use ffprobe to produce the specifications you need, define the output schema (in
 
 **Command:**
 
-ffprobe -v quiet -pretty -print_format json -show_format -show_streams "{inputfilename}" > "{reportfilename}"  
+`ffprobe -v quiet -pretty -print_format json -show_format -show_streams "{inputfilename}" > "{reportfilename}" ` 
 
 **Result:**  
 A report detailing information related to the file format and streams in xml.  
@@ -55,7 +55,7 @@ A report detailing information related to the file format and streams in xml.
 _I’m an archivist who wants to create a clip from an existing video file without changing any characteristics of the file other than duration..._
 
 **Command:** 
-FFmpeg -i {inputfile.extension} -ss 00:00:00.00 -t ## -vcodec copy -acodec copy {outputfile.extension}
+`FFmpeg -i {inputfile.extension} -ss 00:00:00.00 -t ## -vcodec copy -acodec copy {outputfile.extension}`
 
 ***
 
@@ -66,4 +66,4 @@ _I'm an archivist who wants to play a video_
 Use ffplay, an ffmpeg tool, to play your video  
 
 **Command:**  
-ffplay {file input name/.extension}  
+`ffplay {file input name/.extension}  `
