@@ -27,7 +27,7 @@ ffmpeg -i {filepath/inputfile.mkv} -vcodec rawvideo -pix_fmt uyvy422 -vtag 2vuy 
 `-acodec copy`  
 * `-acodec` forces the audio codec onto the file. The copy after the command copies the stream.
 
-{filepath/outputfile.mov}  
+`{filepath/outputfile.mov} ` 
 * This is where you want to export your new, transcoded file (without the curly brackets). 
 
 **Definitions of commonly used FFmpeg options:**
