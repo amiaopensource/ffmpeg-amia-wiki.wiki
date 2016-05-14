@@ -6,13 +6,13 @@ A GUI is a graphical user interface that makes it easy for a user to work with F
 
 Since FFmpeg is used through a command line interface (CLI), there is a relatively steep learning curve for users who are unfamiliar with this type of interface. Using a CLI requires that the user understand how to write commands with the proper language and syntax. Software that provides a GUI makes using FFmpeg as easy as clicking a few buttons and setting a few parameters.
 
-**Examples: **
+**Examples:**
 
-AVANTI - FFmpeg/AviSynth GUI: http://avanti.arrozcru.com/
-WinFF: http://winff.org/html_new/
-FFmpegx (mac): http://www.FFmpegx.com/
-Handbrake: http://handbrake.fr/
-Mpeg streamclip: http://www.squared5.com/
+* AVANTI - FFmpeg/AviSynth GUI: http://avanti.arrozcru.com/
+* WinFF: http://winff.org/html_new/
+* FFmpegx (mac): http://www.FFmpegx.com/
+* Handbrake: http://handbrake.fr/
+* Mpeg streamclip: http://www.squared5.com/
 
 **Limitations to Using a GUI**
 
