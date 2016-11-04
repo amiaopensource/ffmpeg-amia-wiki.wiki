@@ -47,7 +47,7 @@ Use ffprobe to produce the specifications you need, define the output schema (in
 `ffprobe -v quiet -pretty -print_format json -show_format -show_streams "{inputfilename}" > "{reportfilename}" ` 
 
 **Result:**  
-A report detailing information related to the file format and streams in xml.  
+A report detailing information related to the file format and streams in JSON.  
 ***
 
 **Case:**  
@@ -55,7 +55,7 @@ A report detailing information related to the file format and streams in xml.
 _I’m an archivist who wants to create a clip from an existing video file without changing any characteristics of the file other than duration..._
 
 **Command:** 
-`FFmpeg -i {inputfile.extension} -ss 00:00:00.00 -t ## -vcodec copy -acodec copy {outputfile.extension}`
+`ffmpeg -i {inputfile.extension} -ss 00:00:00.00 -t ## -vcodec copy -acodec copy {outputfile.extension}`
 
 ***
 
@@ -63,7 +63,7 @@ _I’m an archivist who wants to create a clip from an existing video file witho
 _I'm an archivist who wants to play a video_  
 
 **Solution:**
-Use ffplay, an ffmpeg tool, to play your video  
+Use ffplay, an FFmpeg tool, to play your video  
 
 **Command:**  
 `ffplay {file input name/.extension}  `
