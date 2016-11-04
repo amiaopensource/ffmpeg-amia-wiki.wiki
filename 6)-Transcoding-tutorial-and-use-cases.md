@@ -26,7 +26,7 @@ Below are some common use cases for creating those specifications.
 
 **Command:**
  
-`FFmpeg -i {filepath/inputfile.mkv} -vcodec rawvideo -pix_fmt uyvy422 -vtag 2vuy -acodec copy {filepath/outputfile.mov}`
+`ffmpeg -i {filepath/inputfile.mkv} -vcodec rawvideo -pix_fmt uyvy422 -vtag 2vuy -acodec copy {filepath/outputfile.mov}`
  
 **Breakdown:**
 
@@ -48,7 +48,7 @@ Below are some common use cases for creating those specifications.
 
 **Command:**
 
-`FFmpeg -i {inputfile.avi} -vcodec copy -map 0:a -map 0:v -acodec copy {outputfile.mov}`
+`ffmpeg -i {inputfile.avi} -vcodec copy -map 0:a -map 0:v -acodec copy {outputfile.mov}`
 
 **Breakdown:**
 
@@ -73,7 +73,7 @@ Below are some common use cases for creating those specifications.
 
 **Command:**
 
-`Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy {filepath/outputfile.mp4}`
+`ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy {filepath/outputfile.mp4}`
 
 **Breakdown:**
 
@@ -89,7 +89,7 @@ Below are some common use cases for creating those specifications.
 
 **Command:**
 
-`Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy -preset veryslow -crf 18 {filepath/outputfile.mp4}`
+`ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -acodec copy -preset veryslow -crf 18 {filepath/outputfile.mp4}`
 
 **Breakdown:**  
 
@@ -100,7 +100,7 @@ Below are some common use cases for creating those specifications.
 
 **Command:**
 
-`Ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -pix_fmt yuv420p -acodec copy -preset medium -crf 18 {filepath/outputfile.mp4}`
+`ffmpeg -i {filepath/inputfile.extension} -vcodec libx264 -pix_fmt yuv420p -acodec copy -preset medium -crf 18 {filepath/outputfile.mp4}`
 
 **Breakdown:**
 
