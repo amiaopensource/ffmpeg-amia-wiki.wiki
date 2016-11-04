@@ -21,7 +21,7 @@ The wiki includes a lot of information that might be useful to your particular a
 Installation instructions from AMIA FFmpeg workshop 2012 - http://tny.cz/42a5f44a  
 http://FFmpeginstaller.com/index.php  
 
-**Installing FFMpeg,  FFProbe, and FFPlay on Windows**  
+**Installing ffmpeg,  ffprobe, and ffplay on Windows**  
  
 As FFmpeg is open source software, it can be downloaded in a ready-to-use form for end-users as well as in a source code form for programmers who are interested in modifying and improving the software.  These instructions will focus on end-users who will install the software in the ready-to-use form.  This form is referred to on the file download site as a “Static Build”.  
  
