@@ -13,6 +13,6 @@ JPEG 2000: jpeg2000, libopenjpeg
 AAC: AAC  
 
 
-**You can generate an updated list, corresponding to the actual installed version of FFmpeg, with the command:**
+**You can generate the list of codecs, corresponding to the actual installed version of FFmpeg, with the command:**
 
 `ffmpeg -codecs -loglevel quiet`
