@@ -2,7 +2,7 @@
 
 **Baseline syntax of an FFmpeg command...**
 
-`FFmpeg [global_options] {[input_file_options] -i ‘input_file’} ... {[output_file_options] ‘output_file’} ... `
+`ffmpeg [global_options] {[input_file_options] -i ‘input_file’} ... {[output_file_options] ‘output_file’} ... `
 
 **Breakdown of commands:**
 
