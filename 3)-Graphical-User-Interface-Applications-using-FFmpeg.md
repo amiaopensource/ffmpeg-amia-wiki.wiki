@@ -13,6 +13,7 @@ Since FFmpeg is used through a command line interface (CLI), there is a relative
 * FFmpegx (mac): http://www.FFmpegx.com/
 * Handbrake: http://handbrake.fr/
 * Mpeg streamclip: http://www.squared5.com/
+* FFmpegYAG (Windows / Linux): https://sourceforge.net/projects/ffmpegyag/
 
 **Limitations to Using a GUI**
 
