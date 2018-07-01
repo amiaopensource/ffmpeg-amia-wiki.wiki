@@ -8,6 +8,7 @@ Since FFmpeg is used through a command line interface (CLI), there is a relative
 
 **Examples:**
 
+* QWinFF: http://qwinff.github.io/
 * AVANTI - FFmpeg/AviSynth GUI: http://avanti.arrozcru.com/
 * WinFF: http://winff.org/html_new/
 * FFmpegx (mac): http://www.FFmpegx.com/
