@@ -9,13 +9,13 @@ Since FFmpeg is used through a command line interface (CLI), there is a relative
 **Examples:**
 
 * Medlexo: http://medlexo.ml/
-[![](https://github.com/ericsia/ffmpegCleanBuild/raw/master/3.png)](https://medlexo.ml/)
+<br>[![](https://github.com/ericsia/ffmpegCleanBuild/raw/master/3.png)](https://medlexo.ml/)
 * QWinFF: http://qwinff.github.io/
 * AVANTI - FFmpeg/AviSynth GUI: http://avanti.arrozcru.com/
 * WinFF: http://winff.org/html_new/
 * FFmpegx (mac): http://www.FFmpegx.com/
 * Handbrake: http://handbrake.fr/
-![](https://handbrake.fr/img/slides/slide1_win.jpg)
+<br>![](https://handbrake.fr/img/slides/slide1_win.jpg)
 * Mpeg streamclip: http://www.squared5.com/
 * FFmpegYAG (Windows / Linux): https://sourceforge.net/projects/ffmpegyag/
 
