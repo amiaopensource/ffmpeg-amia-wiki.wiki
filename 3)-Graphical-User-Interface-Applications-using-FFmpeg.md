@@ -15,6 +15,7 @@ Since FFmpeg is used through a command line interface (CLI), there is a relative
 * WinFF: http://winff.org/html_new/
 * FFmpegx (mac): http://www.FFmpegx.com/
 * Handbrake: http://handbrake.fr/
+![](https://handbrake.fr/img/slides/slide1_win.jpg)
 * Mpeg streamclip: http://www.squared5.com/
 * FFmpegYAG (Windows / Linux): https://sourceforge.net/projects/ffmpegyag/
 
