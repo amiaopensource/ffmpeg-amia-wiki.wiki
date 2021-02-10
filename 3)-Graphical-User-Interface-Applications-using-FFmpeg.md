@@ -19,6 +19,7 @@ Since FFmpeg is used through a command line interface (CLI), there is a relative
 <br>![handbrake screenshot](https://handbrake.fr/img/slides/slide1_win.jpg)
 * Mpeg streamclip: http://www.squared5.com/
 * FFmpegYAG (Windows / Linux): https://sourceforge.net/projects/ffmpegyag/
+* FFWorks(Mac): https://www.ffworks.net/download.html (2020 version)
 
 **Limitations to Using a GUI**
 
