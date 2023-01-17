@@ -8,7 +8,7 @@ Since FFmpeg is used through a command line interface (CLI), there is a relative
 
 **Examples:**
 
-* Medlexo: http://medlexo.ml/
+* Medlexo: http://medlexo.ml/ or https://medlexo.is-an.app/
 <br>[![best lossless ts to mp4 converter and ts joiner](https://user-images.githubusercontent.com/24624808/212974943-f3e20f96-8f5d-42fb-8f33-74c92b0382c3.png)](https://medlexo.is-an.app/)
 * QWinFF: http://qwinff.github.io/
 * AVANTI - FFmpeg/AviSynth GUI: http://avanti.arrozcru.com/
