@@ -9,8 +9,7 @@ Since FFmpeg is used through a command line interface (CLI), there is a relative
 **Examples:**
 
 * Medlexo: http://medlexo.ml/
-<br>[![best lossless ts to mp4 converter and ts joiner](https://github.com/ericsia/ffmpegCleanBuild/raw/master/loseless%20convert%20ts%20to%20mp4%20medlexo.png)](https://medlexo.ml/)
-<br>[![best lossless mp4 m4a combine and merge](https://github.com/ericsia/ffmpegCleanBuild/raw/master/merge%20mp4%20m4a.png)](https://medlexo.ml/)
+<br>[![best lossless ts to mp4 converter and ts joiner](https://user-images.githubusercontent.com/24624808/212974943-f3e20f96-8f5d-42fb-8f33-74c92b0382c3.png)](https://medlexo.is-an.app/)
 * QWinFF: http://qwinff.github.io/
 * AVANTI - FFmpeg/AviSynth GUI: http://avanti.arrozcru.com/
 * WinFF: http://winff.org/html_new/
